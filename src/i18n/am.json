@@ -1,0 +1,12 @@
+{
+  "appName": "ግቢ-ፔይ",
+  "welcome": "እንኳን ደህና መጡ",
+  "water": "ውሃ",
+  "electricity": "መብራት",
+  "usage": "አጠቃቀም",
+  "total": "ጠቅላላ ክፍያ",
+  "unpaid": "ያልተከፈለ",
+  "paid": "ተከፍሏል",
+  "currentReading": "የአሁኑ ንባብ",
+  "previousReading": "የበፊት ንባብ"
+}

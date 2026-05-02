@@ -1,0 +1,12 @@
+{
+  "appName": "Gbi-Pay",
+  "welcome": "Welcome back",
+  "water": "Water",
+  "electricity": "Electricity",
+  "usage": "Usage",
+  "total": "Total Amount",
+  "unpaid": "Unpaid",
+  "paid": "Paid",
+  "currentReading": "Current Reading",
+  "previousReading": "Previous Reading"
+}
